@@ -1,0 +1,107 @@
+\begin{table}[ht]
+\centering
+\caption{Partition recovery and forecast accuracy, averaged over replications (Monte Carlo standard errors in parentheses). ARI: adjusted Rand index of the point partition; CRPS and RMSE of forecasts of $Y_{i,T+h}$; lower is better for CRPS and RMSE. The latent-block model with $\boldsymbol\Theta=\mathbf 0$ was fitted in S1 and S3, where the true $\boldsymbol\Theta$ is furthest from zero.}
+\label{tab:sim_main}
+\small
+\begin{tabular}{llcccc}
+\toprule
+ & & & \multicolumn{2}{c}{CRPS} & RMSE\\
+\cmidrule(lr){4-5}\cmidrule(lr){6-6}
+Scenario & Method & ARI & $h=1$ & $h=1$--$4$ & $h=1$--$4$\\
+\midrule
+S1 ($R=100$) & Latent-block & 1.00 (0.00) & 30.51 (2.13) & 34.87 (1.36) & 116.3 (5.2)\\
+ & \quad with $\boldsymbol\Theta=\mathbf 0$ & 1.00 (0.00) & 30.64 (2.08) & 35.27 (1.36) & 118.9 (5.1)\\
+ & Two-stage & 0.96 (0.01) & 30.61 (2.17) & 35.15 (1.38) & 116.6 (5.2)\\
+ & GSTAR ($K=1$) & -- & 34.56 (2.21) & 44.59 (1.75) & 128.0 (6.3)\\
+\midrule
+S2 ($R=100$) & Latent-block & 0.99 (0.01) & 7.42 (0.21) & 8.23 (0.19) & 19.3 (0.6)\\
+ & Two-stage & 0.70 (0.02) & 7.57 (0.22) & 8.48 (0.21) & 19.7 (0.6)\\
+ & GSTAR ($K=1$) & -- & 8.53 (0.27) & 10.00 (0.27) & 21.9 (0.7)\\
+\midrule
+S3 ($R=100$) & Latent-block & 1.00 (0.00) & 48.08 (3.06) & 64.79 (3.52) & 227.7 (12.9)\\
+ & \quad with $\boldsymbol\Theta=\mathbf 0$ & 1.00 (0.00) & 49.70 (3.11) & 67.20 (3.50) & 239.1 (12.8)\\
+ & Two-stage & 0.91 (0.01) & 47.84 (2.99) & 65.18 (3.39) & 227.2 (12.6)\\
+ & GSTAR ($K=1$) & -- & 58.12 (3.76) & 85.93 (4.63) & 255.0 (15.3)\\
+\midrule
+S4 ($R=100$) & Latent-block & 1.00 (0.00) & 27.11 (1.24) & 33.77 (1.27) & 113.2 (5.6)\\
+ & Two-stage & 0.89 (0.01) & 27.32 (1.28) & 34.24 (1.28) & 113.9 (5.6)\\
+ & GSTAR ($K=1$) & -- & 31.96 (1.62) & 45.61 (1.81) & 132.0 (7.2)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\centering
+\caption{Recovery of block-specific parameters: bias and RMSE of the posterior mean and empirical coverage of 90\% credible intervals, pooled over the three blocks. With $R=100$ replications the Monte Carlo standard error of a pooled coverage near 0.90 is about 0.02.}
+\label{tab:sim_par}
+\small
+\begin{tabular}{llcccccc}
+\toprule
+ & & \multicolumn{3}{c}{Latent-block GSTAR} & \multicolumn{3}{c}{Two-stage}\\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+Scenario & Parameter & Bias & RMSE & Cover. & Bias & RMSE & Cover.\\
+\midrule
+S1 & $\phi_k$ & -0.001 & 0.046 & 0.91 & 0.006 & 0.061 & 0.86\\
+ & $\rho_k$ & 0.011 & 0.043 & 0.93 & 0.002 & 0.059 & 0.89\\
+ & $\delta_k$ & -0.007 & 0.112 & 0.91 & -0.009 & 0.116 & 0.90\\
+ & $\delta^0_k$ & 0.030 & 0.245 & 0.90 & 0.029 & 0.244 & 0.91\\
+\midrule
+S2 & $\phi_k$ & -0.004 & 0.045 & 0.89 & 0.009 & 0.061 & 0.78\\
+ & $\rho_k$ & -0.010 & 0.053 & 0.90 & -0.021 & 0.066 & 0.83\\
+ & $\delta_k$ & -0.001 & 0.115 & 0.89 & -0.003 & 0.119 & 0.90\\
+ & $\delta^0_k$ & -0.021 & 0.231 & 0.89 & -0.015 & 0.238 & 0.88\\
+\midrule
+S3 & $\phi_k$ & -0.004 & 0.040 & 0.91 & 0.016 & 0.074 & 0.81\\
+ & $\rho_k$ & 0.013 & 0.038 & 0.92 & -0.002 & 0.057 & 0.85\\
+ & $\delta_k$ & 0.007 & 0.106 & 0.91 & -0.007 & 0.129 & 0.85\\
+ & $\delta^0_k$ & 0.025 & 0.240 & 0.92 & 0.014 & 0.251 & 0.93\\
+\midrule
+S4 & $\phi_k$ & -0.009 & 0.057 & 0.90 & 0.015 & 0.092 & 0.78\\
+ & $\rho_k$ & 0.017 & 0.058 & 0.90 & -0.012 & 0.096 & 0.80\\
+ & $\delta_k$ & 0.019 & 0.143 & 0.89 & 0.016 & 0.154 & 0.87\\
+ & $\delta^0_k$ & 0.023 & 0.283 & 0.93 & 0.019 & 0.285 & 0.91\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\centering
+\caption{Additional scenarios. S5: 30 districts on a $5\times6$ lattice with three non-contiguous blocks. S6: no block structure (all districts share the same coefficients and $\boldsymbol\Theta=\mathbf 0$), fitted with $K=3$. Coverage of 90\% intervals pooled over blocks and over $\phi_k,\rho_k,\delta_k,\delta^0_k$; in S6 it refers to the common true values. Monte Carlo standard errors in parentheses.}
+\label{tab:sim_extra}
+\small
+\begin{tabular}{llcccc}
+\toprule
+Scenario & Method & ARI & Blocks used & CRPS, $h=1$--$4$ & Coverage\\
+\midrule
+S5 ($R=50$) & Latent-block & 1.00 (0.00) & 3.00 (0.00) & 32.06 (1.10) & 0.89\\
+ & Two-stage & 0.97 (0.01) & 3 & 32.15 (1.10) & 0.85\\
+ & GSTAR ($K=1$) & -- & 1 & 42.04 (1.44) & --\\
+\midrule
+S6 ($R=50$) & Latent-block & -- & 1.04 (0.03) & 5.43 (0.12) & 0.94\\
+ & Two-stage & -- & 3 & 5.47 (0.12) & 0.86\\
+ & GSTAR ($K=1$) & -- & 1 & 5.43 (0.12) & 0.92\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\centering
+\caption{Convergence across simulated data sets: four chains per data set, each started from a different partition. $\widehat R_{\max}$ and $\mathrm{ESS}_{\min}$ are the largest split-$\widehat R$ and smallest bulk effective sample size over all continuous parameters of a fit; agreement is the share of data sets in which the four chains return the same point partition. In S6 the summaries use the shared parameters only, because the coefficients of empty blocks are not identified.}
+\label{tab:sim_conv}
+\small
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{lcccccc}
+\toprule
+ & & & \multicolumn{2}{c}{Share with $\widehat R_{\max}$} & & \\
+\cmidrule(lr){4-5}
+Scenario & Data sets & Median $\widehat R_{\max}$ & $<1.01$ & $<1.05$ & Median $\mathrm{ESS}_{\min}$ & Agreement\\
+\midrule
+S1 & 10 & 1.005 & 0.70 & 1.00 & 596 & 1.00\\
+S2 & 10 & 1.008 & 0.60 & 0.80 & 510 & 0.80\\
+S3 & 10 & 1.007 & 0.70 & 0.80 & 593 & 1.00\\
+S4 & 10 & 1.010 & 0.60 & 1.00 & 471 & 1.00\\
+S5 & 10 & 1.004 & 1.00 & 1.00 & 902 & 1.00\\
+S6 & 10 & 1.019 & 0.50 & 0.60 & 439 & 1.00\\
+\bottomrule
+\end{tabular}
+\end{table}

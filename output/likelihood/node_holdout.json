@@ -1,0 +1,14 @@
+{
+ "global intercept": {
+  "n_test": 728,
+  "tweedie_logscore": -2.6164,
+  "hurdle_logscore": -2.6035,
+  "diff_total": 9.4
+ },
+ "district intercepts": {
+  "n_test": 728,
+  "tweedie_logscore": -2.5712,
+  "hurdle_logscore": -2.5504,
+  "diff_total": 15.1
+ }
+}

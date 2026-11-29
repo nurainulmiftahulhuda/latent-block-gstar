@@ -1,0 +1,336 @@
+{
+ "Tweedie | global intercept": {
+  "loglik": -10285.6,
+  "params": 11,
+  "AIC": 20593.2,
+  "obs_zero": 0.442,
+  "pred_zero": 0.456,
+  "max_abs_zero_err_district": 0.295,
+  "pit_chi2": 71.5,
+  "pit_hist": [
+   338,
+   361,
+   351,
+   397,
+   429,
+   455,
+   380,
+   328,
+   295,
+   292
+  ],
+  "extra": {
+   "phi": 7.514,
+   "p": 1.422
+  },
+  "converged": true,
+  "zero_by_district": {
+   "Bengkayang": [
+    0.398,
+    0.471
+   ],
+   "Kapuas Hulu": [
+    0.471,
+    0.365
+   ],
+   "Kayong Utara": [
+    0.595,
+    0.475
+   ],
+   "Ketapang": [
+    0.143,
+    0.344
+   ],
+   "Kota Pontianak": [
+    0.907,
+    0.613
+   ],
+   "Kota Singkawang": [
+    0.776,
+    0.617
+   ],
+   "Kubu Raya": [
+    0.409,
+    0.46
+   ],
+   "Landak": [
+    0.232,
+    0.393
+   ],
+   "Melawi": [
+    0.378,
+    0.479
+   ],
+   "Mempawah": [
+    0.436,
+    0.538
+   ],
+   "Sambas": [
+    0.444,
+    0.477
+   ],
+   "Sanggau": [
+    0.236,
+    0.361
+   ],
+   "Sekadau": [
+    0.463,
+    0.402
+   ],
+   "Sintang": [
+    0.297,
+    0.382
+   ]
+  }
+ },
+ "Hurdle-Gamma | global intercept": {
+  "loglik": -10158.7,
+  "params": 19,
+  "AIC": 20355.4,
+  "obs_zero": 0.442,
+  "pred_zero": 0.442,
+  "max_abs_zero_err_district": 0.202,
+  "pit_chi2": 38.1,
+  "pit_hist": [
+   339,
+   311,
+   394,
+   401,
+   425,
+   371,
+   380,
+   367,
+   323,
+   315
+  ],
+  "extra": {
+   "shape": 1.232
+  },
+  "converged": true,
+  "zero_by_district": {
+   "Bengkayang": [
+    0.398,
+    0.455
+   ],
+   "Kapuas Hulu": [
+    0.471,
+    0.299
+   ],
+   "Kayong Utara": [
+    0.595,
+    0.467
+   ],
+   "Ketapang": [
+    0.143,
+    0.278
+   ],
+   "Kota Pontianak": [
+    0.907,
+    0.705
+   ],
+   "Kota Singkawang": [
+    0.776,
+    0.717
+   ],
+   "Kubu Raya": [
+    0.409,
+    0.439
+   ],
+   "Landak": [
+    0.232,
+    0.338
+   ],
+   "Melawi": [
+    0.378,
+    0.46
+   ],
+   "Mempawah": [
+    0.436,
+    0.575
+   ],
+   "Sambas": [
+    0.444,
+    0.48
+   ],
+   "Sanggau": [
+    0.236,
+    0.3
+   ],
+   "Sekadau": [
+    0.463,
+    0.353
+   ],
+   "Sintang": [
+    0.297,
+    0.319
+   ]
+  }
+ },
+ "Tweedie | district intercepts": {
+  "loglik": -10060.5,
+  "params": 24,
+  "AIC": 20169.0,
+  "obs_zero": 0.442,
+  "pred_zero": 0.458,
+  "max_abs_zero_err_district": 0.157,
+  "pit_chi2": 79.1,
+  "pit_hist": [
+   317,
+   368,
+   364,
+   420,
+   428,
+   424,
+   406,
+   320,
+   269,
+   310
+  ],
+  "extra": {
+   "phi": 7.061,
+   "p": 1.402
+  },
+  "converged": true,
+  "zero_by_district": {
+   "Bengkayang": [
+    0.398,
+    0.434
+   ],
+   "Kapuas Hulu": [
+    0.471,
+    0.406
+   ],
+   "Kayong Utara": [
+    0.595,
+    0.623
+   ],
+   "Ketapang": [
+    0.143,
+    0.299
+   ],
+   "Kota Pontianak": [
+    0.907,
+    0.841
+   ],
+   "Kota Singkawang": [
+    0.776,
+    0.714
+   ],
+   "Kubu Raya": [
+    0.409,
+    0.468
+   ],
+   "Landak": [
+    0.232,
+    0.306
+   ],
+   "Melawi": [
+    0.378,
+    0.406
+   ],
+   "Mempawah": [
+    0.436,
+    0.415
+   ],
+   "Sambas": [
+    0.444,
+    0.43
+   ],
+   "Sanggau": [
+    0.236,
+    0.299
+   ],
+   "Sekadau": [
+    0.463,
+    0.414
+   ],
+   "Sintang": [
+    0.297,
+    0.352
+   ]
+  }
+ },
+ "Hurdle-Gamma | district intercepts": {
+  "loglik": -9909.3,
+  "params": 45,
+  "AIC": 19908.5,
+  "obs_zero": 0.442,
+  "pred_zero": 0.442,
+  "max_abs_zero_err_district": 0.0,
+  "pit_chi2": 28.9,
+  "pit_hist": [
+   345,
+   361,
+   400,
+   380,
+   398,
+   389,
+   369,
+   360,
+   286,
+   338
+  ],
+  "extra": {
+   "shape": 1.308
+  },
+  "converged": true,
+  "zero_by_district": {
+   "Bengkayang": [
+    0.398,
+    0.398
+   ],
+   "Kapuas Hulu": [
+    0.471,
+    0.471
+   ],
+   "Kayong Utara": [
+    0.595,
+    0.595
+   ],
+   "Ketapang": [
+    0.143,
+    0.143
+   ],
+   "Kota Pontianak": [
+    0.907,
+    0.907
+   ],
+   "Kota Singkawang": [
+    0.776,
+    0.776
+   ],
+   "Kubu Raya": [
+    0.409,
+    0.409
+   ],
+   "Landak": [
+    0.232,
+    0.232
+   ],
+   "Melawi": [
+    0.378,
+    0.378
+   ],
+   "Mempawah": [
+    0.436,
+    0.436
+   ],
+   "Sambas": [
+    0.444,
+    0.444
+   ],
+   "Sanggau": [
+    0.236,
+    0.236
+   ],
+   "Sekadau": [
+    0.463,
+    0.463
+   ],
+   "Sintang": [
+    0.297,
+    0.297
+   ]
+  }
+ }
+}
